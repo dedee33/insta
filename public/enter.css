@@ -1,0 +1,37 @@
+body{
+    background-image: url("black.PNG");
+    background-size: cover;
+}
+
+
+#img{
+    
+    margin-top: 250px;
+    margin-left: 42%;
+    height: 80px;
+
+}
+#foot{
+    margin-left: 40%;
+    margin-top: 200px;
+    padding-left: 30px;
+    padding-top: 50px;
+}
+#mtt{
+    background:none;
+}
+
+#meta{
+   background: linear-gradient(
+      45deg,
+      #f09433 0%,
+      #e6683c 25%,
+      #dc2743 50%,
+      #cc2366 75%,
+      #bc1888 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; /* for Firefox */
+    color: transparent;
+}
